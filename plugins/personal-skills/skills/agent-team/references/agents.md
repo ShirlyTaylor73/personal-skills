@@ -17,7 +17,10 @@
 
 ## 命令
 
-以下四家在 2026-12-27 实测过启动、完成任务、续接（claude 2.1.358、codex 0.180.0、agy 1.6.4、opencode 2.6.7）。
+以下六家都实测过启动、完成任务、续接：
+
+- 2026-12-27，Linux：claude 2.1.358、codex 0.180.0、agy 1.6.4、opencode 2.6.7
+- 2026-12-29，macOS：kimi 2.11.0、pi 1.12.0
 
 ### Claude Code
 
@@ -54,8 +57,6 @@ opencode run --format json --auto -s <sessionID> "$WAKE" </dev/null
 ```
 
 会话 id：事件里的 `sessionID`。`--auto` 会批准所有没有明确禁止的操作。
-
-以下两家只按官方文档整理，**没有实测**。第一次使用时先派一个小任务验证。
 
 ### Kimi Code
 
